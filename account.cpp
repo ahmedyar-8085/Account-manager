@@ -29,7 +29,7 @@ public:
     vector<deposit> adddeposit;
     vector<withdrawal> addwithdrawal;
 
-    void daaloander()
+    void deposit_amount()
     {
         deposit d1;
         cout << "enter the amount to deposit: ";
@@ -53,7 +53,7 @@ public:
         cout << "Deposit successful; New balance: " << balance << endl;
     }
 
-    void nikaalo()
+    void withdraw_amount()
     {
         withdrawal w1;
         cout << "enter the amount to withdraw: " << endl;
@@ -182,7 +182,7 @@ int main()
                 cout << "log in first" << endl;
                 break;
             }
-            currentuser.daaloander();
+            currentuser.deposit_amount();
         }
         break;
 
@@ -194,7 +194,7 @@ int main()
                 cout << "log in first" << endl;
                 break;
             };
-            currentuser.nikaalo();
+            currentuser.withdraw_amount();
         }
         break;
 
